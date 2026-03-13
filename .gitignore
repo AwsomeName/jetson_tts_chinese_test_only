@@ -1,0 +1,27 @@
+# generated outputs
+**/out/
+**/logs/
+**/build/
+**/.mamba/
+
+# large model assets
+**/models/
+**/*.onnx
+**/*.onnx.json
+**/*.bin
+**/*.wav
+**/*.pt
+**/*.pth
+
+# cloned third-party source/cache
+tts-cpp-piper-v2/piper-src/
+tts-debug/
+
+# python/cache
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+
+# system/editor
+.DS_Store
+*.swp

@@ -1,0 +1,2501 @@
+[  3%] Creating directories for 'piper_phonemize_external'
+[  6%] Creating directories for 'fmt_external'
+[ 10%] Creating directories for 'spdlog_external'
+[ 13%] Performing download step (download, verify and extract) for 'piper_phonemize_external'
+[ 16%] Performing download step (download, verify and extract) for 'fmt_external'
+[ 20%] Performing download step (download, verify and extract) for 'spdlog_external'
+-- Downloading...
+   dst='/work/tts-cpp-piper-v2/piper-src/build/p/src/master.zip'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/rhasspy/piper-phonemize/archive/refs/heads/master.zip'
+-- Downloading...
+   dst='/work/tts-cpp-piper-v2/piper-src/build/f/src/10.0.0.zip'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/fmtlib/fmt/archive/refs/tags/10.0.0.zip'
+-- Downloading...
+   dst='/work/tts-cpp-piper-v2/piper-src/build/s/src/v1.12.0.zip'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/gabime/spdlog/archive/refs/tags/v1.12.0.zip'
+-- Downloading... done
+-- extracting...
+     src='/work/tts-cpp-piper-v2/piper-src/build/f/src/10.0.0.zip'
+     dst='/work/tts-cpp-piper-v2/piper-src/build/f/src/fmt_external'
+-- extracting... [tar xfz]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[ 23%] No update step for 'fmt_external'
+[ 26%] No patch step for 'fmt_external'
+[ 30%] Performing configure step for 'fmt_external'
+-- CMake version: 3.27.9
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting CXX compiler ABI info
+-- Downloading... done
+-- extracting...
+     src='/work/tts-cpp-piper-v2/piper-src/build/s/src/v1.12.0.zip'
+     dst='/work/tts-cpp-piper-v2/piper-src/build/s/src/spdlog_external'
+-- extracting... [tar xfz]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[ 33%] No update step for 'spdlog_external'
+-- Detecting CXX compiler ABI info - done
+[ 36%] No patch step for 'spdlog_external'
+[ 40%] Performing configure step for 'spdlog_external'
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Version: 10.0.0
+-- Build type: Release
+-- Target 'doc' disabled (requires doxygen)
+-- Configuring done (1.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /work/tts-cpp-piper-v2/piper-src/build/f/src/fmt_external-build
+[ 43%] Performing build step for 'fmt_external'
+[ 33%] Building CXX object CMakeFiles/fmt.dir/src/os.cc.o
+[ 66%] Building CXX object CMakeFiles/fmt.dir/src/format.cc.o
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Build spdlog: 1.12.0
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - found
+-- Found Threads: TRUE  
+-- Build type: Release
+-- Generating example(s)
+-- Generating install
+-- Configuring done (3.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /work/tts-cpp-piper-v2/piper-src/build/s/src/spdlog_external-build
+[ 46%] Performing build step for 'spdlog_external'
+[ 10%] Building CXX object CMakeFiles/spdlog.dir/src/spdlog.cpp.o
+-- Downloading... done
+-- extracting...
+     src='/work/tts-cpp-piper-v2/piper-src/build/p/src/master.zip'
+     dst='/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external'
+-- extracting... [tar xfz]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[ 50%] No update step for 'piper_phonemize_external'
+[ 53%] No patch step for 'piper_phonemize_external'
+[ 56%] Performing configure step for 'piper_phonemize_external'
+[ 20%] Building CXX object CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+Downloading https://github.com/microsoft/onnxruntime/releases/download/v1.14.1/onnxruntime-linux-aarch64-1.14.1.tgz
+CMake Warning (dev) at /usr/local/lib/python3.8/dist-packages/cmake/data/share/cmake-3.27/Modules/ExternalProject.cmake:3136 (message):
+  The DOWNLOAD_EXTRACT_TIMESTAMP option was not given and policy CMP0135 is
+  not set.  The policy's OLD behavior will be used.  When using a URL
+  download, the timestamps of extracted files should preferably be that of
+  the time of extraction, otherwise code that depends on the extracted
+  contents might not be rebuilt if the URL changes.  The OLD behavior
+  preserves the timestamps from the archive instead, but this is usually not
+  what you want.  Update your project to the NEW behavior or specify the
+  DOWNLOAD_EXTRACT_TIMESTAMP option with a value of true to avoid this
+  robustness issue.
+Call Stack (most recent call first):
+  /usr/local/lib/python3.8/dist-packages/cmake/data/share/cmake-3.27/Modules/ExternalProject.cmake:4345 (_ep_add_download_command)
+  CMakeLists.txt:104 (ExternalProject_Add)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring done (10.6s)
+-- Generating done (0.2s)
+-- Build files have been written to: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build
+[ 60%] Performing build step for 'piper_phonemize_external'
+[  5%] Creating directories for 'espeak_ng_external'
+[ 10%] Performing download step (download, verify and extract) for 'espeak_ng_external'
+-- Downloading...
+   dst='/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/0f65aa301e0d6bae5e172cc74197d32a6182200f.zip'
+   timeout='none'
+   inactivity timeout='none'
+-- Using src='https://github.com/rhasspy/espeak-ng/archive/0f65aa301e0d6bae5e172cc74197d32a6182200f.zip'
+[ 30%] Building CXX object CMakeFiles/spdlog.dir/src/color_sinks.cpp.o
+-- Downloading... done
+-- extracting...
+     src='/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/0f65aa301e0d6bae5e172cc74197d32a6182200f.zip'
+     dst='/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external'
+-- extracting... [tar xfz]
+-- extracting... [analysis]
+-- extracting... [rename]
+-- extracting... [clean up]
+-- extracting... done
+[ 15%] No update step for 'espeak_ng_external'
+[ 21%] No patch step for 'espeak_ng_external'
+[ 26%] Performing configure step for 'espeak_ng_external'
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+[100%] Linking CXX static library libfmt.a
+[100%] Built target fmt
+[ 63%] Performing install step for 'fmt_external'
+[100%] Built target fmt
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/lib/libfmt.a
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/args.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/chrono.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/color.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/compile.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/core.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/format.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/format-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/os.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/ostream.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/printf.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/ranges.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/std.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/include/fmt/xchar.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/lib/cmake/fmt/fmt-config.cmake
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/lib/cmake/fmt/fmt-config-version.cmake
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/lib/cmake/fmt/fmt-targets.cmake
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/lib/cmake/fmt/fmt-targets-release.cmake
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/fi/lib/pkgconfig/fmt.pc
+[ 66%] Completed 'fmt_external'
+[ 66%] Built target fmt_external
+[ 40%] Building CXX object CMakeFiles/spdlog.dir/src/file_sinks.cpp.o
+[ 50%] Building CXX object CMakeFiles/spdlog.dir/src/async.cpp.o
+-- Looking for mkstemp
+-- Looking for mkstemp - found
+-- Configuration:
+--   shared: ON
+--   mbrola: OFF (MBROLA_BIN-NOTFOUND)
+--   libsonic: OFF (sonic /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/_deps/sonic-git-src)
+--   libpcaudio: OFF (PCAUDIO_LIB-NOTFOUND PCAUDIO_INC-NOTFOUND)
+--   klatt: OFF
+--   speech-player: OFF
+--   async: OFF
+-- Configuring done (16.6s)
+-- Generating done (0.6s)
+-- Build files have been written to: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build
+[ 31%] Performing build step for 'espeak_ng_external'
+[  0%] Building C object CMakeFiles/sonic.dir/_deps/sonic-git-src/sonic.c.o
+[  0%] Built target sonic
+[  1%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/case.c.o
+[  1%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/categories.c.o
+[  2%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/ctype.c.o
+[  3%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/proplist.c.o
+[  3%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/scripts.c.o
+[  4%] Building C object src/ucd-tools/CMakeFiles/ucd.dir/src/tostring.c.o
+[  5%] Linking C static library libucd.a
+[  5%] Built target ucd
+[  6%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/frame.cpp.o
+[  6%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/speechPlayer.cpp.o
+[  7%] Building CXX object src/speechPlayer/CMakeFiles/speechPlayer.dir/src/speechWaveGenerator.cpp.o
+[ 60%] Building CXX object CMakeFiles/spdlog.dir/src/cfg.cpp.o
+[  7%] Linking CXX static library libspeechPlayer.a
+[  7%] Built target speechPlayer
+[  7%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/common.c.o
+[  8%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/mnemonics.c.o
+[  9%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/error.c.o
+[  9%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/ieee80.c.o
+[ 10%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/compiledata.c.o
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c: In function ‘LoadSpect’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:923:40: warning: ‘%s’ directive output may be truncated writing up to 294 bytes into a region of size 275 [-Wformat-truncation=]
+  923 |  snprintf(filename, sizeof(filename), "%s/%s", ctx->phsrc, path);
+      |                                        ^~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:923:2: note: ‘snprintf’ output 2 or more bytes (assuming 296) into a destination of size 275
+  923 |  snprintf(filename, sizeof(filename), "%s/%s", ctx->phsrc, path);
+      |  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c: In function ‘CompilePhonemeFiles’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2276:21: warning: ‘%s’ directive writing up to 255 bytes into a region of size between 80 and 374 [-Wformat-overflow=]
+ 2276 |    sprintf(buf, "%s/%s", ctx->phsrc, ctx->item_string);
+      |                     ^~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2276:4: note: ‘sprintf’ output between 2 and 551 bytes into a destination of size 375
+ 2276 |    sprintf(buf, "%s/%s", ctx->phsrc, ctx->item_string);
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c: In function ‘espeak_ng_CompilePhonemeDataPath’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2366:20: warning: ‘/phonemes’ directive writing 9 bytes into a region of size between 1 and 295 [-Wformat-overflow=]
+ 2366 |  sprintf(fname, "%s/phonemes", ctx->phsrc);
+      |                    ^~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2366:2: note: ‘sprintf’ output between 10 and 304 bytes into a destination of size 295
+ 2366 |  sprintf(fname, "%s/phonemes", ctx->phsrc);
+      |  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2374:21: warning: ‘%s’ directive writing 17 bytes into a region of size between 0 and 294 [-Wformat-overflow=]
+ 2374 |  sprintf(fname, "%s/%s", phdst, "phondata-manifest");
+      |                     ^~          ~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2374:2: note: ‘sprintf’ output between 19 and 313 bytes into a destination of size 295
+ 2374 |  sprintf(fname, "%s/%s", phdst, "phondata-manifest");
+      |  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2392:21: warning: ‘%s’ directive writing 8 bytes into a region of size between 0 and 294 [-Wformat-overflow=]
+ 2392 |  sprintf(fname, "%s/%s", phdst, "phondata");
+      |                     ^~          ~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2392:2: note: ‘sprintf’ output between 10 and 304 bytes into a destination of size 295
+ 2392 |  sprintf(fname, "%s/%s", phdst, "phondata");
+      |  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2402:21: warning: ‘%s’ directive writing 9 bytes into a region of size between 0 and 294 [-Wformat-overflow=]
+ 2402 |  sprintf(fname, "%s/%s", phdst, "phonindex");
+      |                     ^~          ~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2402:2: note: ‘sprintf’ output between 11 and 305 bytes into a destination of size 295
+ 2402 |  sprintf(fname, "%s/%s", phdst, "phonindex");
+      |  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2413:21: warning: ‘%s’ directive writing 7 bytes into a region of size between 0 and 294 [-Wformat-overflow=]
+ 2413 |  sprintf(fname, "%s/%s", phdst, "phontab");
+      |                     ^~          ~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2413:2: note: ‘sprintf’ output between 9 and 303 bytes into a destination of size 295
+ 2413 |  sprintf(fname, "%s/%s", phdst, "phontab");
+      |  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2425:20: warning: ‘/compile_prog_log’ directive writing 17 bytes into a region of size between 1 and 295 [-Wformat-overflow=]
+ 2425 |  sprintf(fname, "%s/compile_prog_log", ctx->phsrc);
+      |                    ^~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledata.c:2425:2: note: ‘sprintf’ output between 18 and 312 bytes into a destination of size 295
+ 2425 |  sprintf(fname, "%s/compile_prog_log", ctx->phsrc);
+      |  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 70%] Building CXX object CMakeFiles/spdlog.dir/src/bundled_fmtlib_format.cpp.o
+[ 10%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/compiledict.c.o
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledict.c: In function ‘espeak_ng_CompileDictionary’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledict.c:1556:23: warning: ‘rules.txt’ directive writing 9 bytes into a region of size between 6 and 300 [-Wformat-overflow=]
+ 1556 |  sprintf(fname_in, "%srules.txt", path);
+      |                       ^~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/compiledict.c:1556:2: note: ‘sprintf’ output between 10 and 304 bytes into a destination of size 300
+ 1556 |  sprintf(fname_in, "%srules.txt", path);
+      |  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 11%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/dictionary.c.o
+[ 12%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/encoding.c.o
+[ 12%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/intonation.c.o
+[ 13%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/langopts.c.o
+[ 13%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/numbers.c.o
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c: In function ‘TranslateNumber_1’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1685:24: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘long int’ [-Wformat=]
+ 1685 |     sprintf(string, "_%dn", value);
+      |                       ~^    ~~~~~
+      |                        |    |
+      |                        int  long int
+      |                       %ld
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c: In function ‘LookupNum3’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1329:32: warning: ‘%s’ directive writing up to 19 bytes into a region of size between 0 and 49 [-Wformat-overflow=]
+ 1329 |     sprintf(ph_thousands, "%s%c%s%c", ph_digits, phonEND_WORD, ph_10T, phonEND_WORD);
+      |                                ^~                              ~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1329:5: note: ‘sprintf’ output between 3 and 71 bytes into a destination of size 50
+ 1329 |     sprintf(ph_thousands, "%s%c%s%c", ph_digits, phonEND_WORD, ph_10T, phonEND_WORD);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1327:32: warning: ‘%s’ directive writing up to 49 bytes into a region of size between 30 and 49 [-Wformat-overflow=]
+ 1327 |     sprintf(ph_thousands, "%s%c%s%c", ph_10T, phonEND_WORD, ph_digits, phonEND_WORD);
+      |                                ^~                           ~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1327:5: note: ‘sprintf’ output between 3 and 71 bytes into a destination of size 50
+ 1327 |     sprintf(ph_thousands, "%s%c%s%c", ph_10T, phonEND_WORD, ph_digits, phonEND_WORD);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1393:22: warning: ‘%s’ directive writing up to 49 bytes into a region of size between 40 and 100 [-Wformat-overflow=]
+ 1393 |   sprintf(buf1, "%s%s%s%s", ph_thousands, ph_thousand_and, ph_digits, ph_100);
+      |                      ^~                                    ~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1393:3: note: ‘sprintf’ output between 1 and 129 bytes into a destination of size 100
+ 1393 |   sprintf(buf1, "%s%s%s%s", ph_thousands, ph_thousand_and, ph_digits, ph_100);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c: In function ‘TranslateNumber_1’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1572:28: warning: ‘sprintf’ may write a terminating nul past the end of the destination [-Wformat-overflow=]
+ 1572 |      sprintf(string, "_x#%s", suffix);
+      |                            ^
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/numbers.c:1572:6: note: ‘sprintf’ output between 4 and 33 bytes into a destination of size 32
+ 1572 |      sprintf(string, "_x#%s", suffix);
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 14%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/phoneme.c.o
+[ 15%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/phonemelist.c.o
+[ 15%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/readclause.c.o
+[ 16%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/setlengths.c.o
+[ 16%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/soundicon.c.o
+[ 17%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/spect.c.o
+[ 18%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/ssml.c.o
+[ 18%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/synthdata.c.o
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/ssml.c: In function ‘ParseSsmlReference’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/ssml.c:1007:29: warning: format ‘%x’ expects argument of type ‘unsigned int *’, but argument 3 has type ‘int *’ [-Wformat=]
+ 1007 |    return sscanf(&ref[2], "%x", c1);
+      |                            ~^   ~~
+      |                             |   |
+      |                             |   int *
+      |                             unsigned int *
+      |                            %x
+[ 19%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/synthesize.c.o
+[ 19%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/tr_languages.c.o
+[ 20%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/translate.c.o
+[ 21%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/translateword.c.o
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/translateword.c: In function ‘TranslateLetter’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/translateword.c:1020:25: warning: ‘%s’ directive writing up to 29 bytes into a region of size between 0 and 79 [-Wformat-overflow=]
+ 1020 |   sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, capital, ph_buf); // the 0xff marker will be removed or replaced in SetSpellingStress()
+      |                         ^~                        ~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/translateword.c:1020:3: note: ‘sprintf’ output between 2 and 189 bytes into a destination of size 80
+ 1020 |   sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, capital, ph_buf); // the 0xff marker will be removed or replaced in SetSpellingStress()
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/translateword.c:1018:25: warning: ‘%s’ directive writing up to 79 bytes into a region of size between 0 and 79 [-Wformat-overflow=]
+ 1018 |   sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, ph_buf, capital);
+      |                         ^~                        ~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/translateword.c:1018:3: note: ‘sprintf’ output between 2 and 189 bytes into a destination of size 80
+ 1018 |   sprintf(ph_buf2, "%c%s%s%s", 0xff, ph_alphabet, ph_buf, capital);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 21%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/voices.c.o
+[ 22%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/wavegen.c.o
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c: In function ‘LoadVoice’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c:428:7: warning: unused variable ‘name2’ [-Wunused-variable]
+  428 |  char name2[80];
+      |       ^~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c:427:7: warning: unused variable ‘name1’ [-Wunused-variable]
+  427 |  char name1[40];
+      |       ^~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c:454:19: warning: ‘%s’ directive writing up to 39 bytes into a region of size between 19 and 285 [-Wformat-overflow=]
+  454 |   sprintf(buf, "%s%s", path_voices, voicename); // look in the main voices directory
+      |                   ^~                ~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c:454:3: note: ‘sprintf’ output between 1 and 306 bytes into a destination of size 285
+  454 |   sprintf(buf, "%s%s", path_voices, voicename); // look in the main voices directory
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c:458:20: warning: ‘%s’ directive writing up to 39 bytes into a region of size between 19 and 285 [-Wformat-overflow=]
+  458 |    sprintf(buf, "%s%s", path_voices, voicename); // look in the main languages directory
+      |                    ^~                ~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c:458:4: note: ‘sprintf’ output between 1 and 306 bytes into a destination of size 285
+  458 |    sprintf(buf, "%s%s", path_voices, voicename); // look in the main languages directory
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c: In function ‘SetVoiceScores’:
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c:963:27: warning: ‘%s’ directive writing up to 79 bytes into a region of size between 73 and 327 [-Wformat-overflow=]
+  963 |   sprintf(buf, "%s/voices/%s", path_home, language);
+      |                           ^~              ~~~~~~~~
+/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external/src/libespeak-ng/voices.c:963:3: note: ‘sprintf’ output between 9 and 342 bytes into a destination of size 335
+  963 |   sprintf(buf, "%s/voices/%s", path_home, language);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 22%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/speech.c.o
+[ 23%] Building C object src/libespeak-ng/CMakeFiles/espeak-ng.dir/espeak_api.c.o
+[ 24%] Linking C shared library libespeak-ng.so
+[ 24%] Built target espeak-ng
+[ 24%] Building C object src/CMakeFiles/espeak-ng-bin.dir/espeak-ng.c.o
+[ 25%] Linking C executable espeak-ng
+[ 25%] Built target espeak-ng-bin
+[ 26%] Link espeak-ng to compat names
+[ 27%] Compile intonations
+Compiled 30 intonation tunes: 0 errors.
+[ 27%] Compile phonemes
+[ 27%] Built target speak-ng
+Compiling phoneme data: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/../phsource/phonemes
+
+Refs 4484,  Reused 3509
+Compiled phonemes: 0 errors.
+[ 27%] Generating espeak-ng-data/af_dict
+[ 28%] Generating espeak-ng-data/am_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/am_dict'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/af_dict'
+Using phonemetable: 'am'
+Using phonemetable: 'af'
+Compiling: 'am_list'
+Compiling: 'af_list'
+	31 entries
+Compiling: 'am_emoji'
+	1639 entries
+Compiling: 'am_rules'
+	345 rules, 7 groups (0)
+
+[ 28%] Generating espeak-ng-data/an_dict
+	1584 entries
+Compiling: 'af_emoji'
+	1639 entries
+Compiling: 'af_rules'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/an_dict'
+Using phonemetable: 'an'
+Compiling: 'an_list'
+	484 entries
+Compiling: 'an_rules'
+	184 rules, 29 groups (0)
+
+[ 29%] Generating espeak-ng-data/ar_dict
+	5202 rules, 60 groups (0)
+
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ar_dict'
+Using phonemetable: 'ar'
+Compiling: 'ar_listx'
+[ 30%] Generating espeak-ng-data/as_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/as_dict'
+Using phonemetable: 'as'
+Compiling: 'as_list'
+	209 entries
+Compiling: 'as_rules'
+	146 rules, 66 groups (66)
+
+[ 30%] Generating espeak-ng-data/az_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/az_dict'
+Using phonemetable: 'az'
+Compiling: 'az_list'
+	84 entries
+Compiling: 'az_emoji'
+	1639 entries
+Compiling: 'az_rules'
+	58 rules, 34 groups (0)
+
+[ 31%] Generating espeak-ng-data/ba_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ba_dict'
+Using phonemetable: 'ba'
+Compiling: 'ba_list'
+	70 entries
+Compiling: 'ba_rules'
+	52 rules, 44 groups (0)
+
+[ 31%] Generating espeak-ng-data/be_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/be_dict'
+Using phonemetable: 'be'
+Compiling: 'be_list'
+	77 entries
+Compiling: 'be_rules'
+	83 rules, 33 groups (32)
+
+[ 32%] Generating espeak-ng-data/bg_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/bg_dict'
+Using phonemetable: 'bg'
+Compiling: 'bg_listx'
+	2790 entries
+Compiling: 'bg_list'
+	231 entries
+Compiling: 'bg_emoji'
+	1639 entries
+Compiling: 'bg_rules'
+	118 rules, 31 groups (30)
+
+[ 33%] Generating espeak-ng-data/bn_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/bn_dict'
+Using phonemetable: 'bn'
+Compiling: 'bn_list'
+	380 entries
+Compiling: 'bn_emoji'
+	1639 entries
+Compiling: 'bn_rules'
+	168 rules, 68 groups (67)
+
+[ 33%] Generating espeak-ng-data/bpy_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/bpy_dict'
+Using phonemetable: 'bpy'
+Compiling: 'bpy_list'
+	179 entries
+Compiling: 'bpy_rules'
+	212 rules, 63 groups (63)
+
+[ 34%] Generating espeak-ng-data/bs_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/bs_dict'
+Using phonemetable: 'hr'
+Compiling: 'bs_list'
+	613 entries
+Compiling: 'bs_emoji'
+	1635 entries
+Compiling: 'bs_rules'
+	112 rules, 34 groups (0)
+
+[ 34%] Generating espeak-ng-data/ca_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ca_dict'
+Using phonemetable: 'ca'
+Compiling: 'ca_list'
+	192 entries
+Compiling: 'ca_emoji'
+	1639 entries
+Compiling: 'ca_rules'
+	134 rules, 28 groups (0)
+
+[ 35%] Generating espeak-ng-data/chr_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/chr_dict'
+Using phonemetable: 'chr'
+Compiling: 'chr_list'
+	0 entries
+Compiling: 'chr_rules'
+	198 rules, 27 groups (0)
+
+[ 36%] Generating espeak-ng-data/cmn_dict
+	30089 entries
+Compiling: 'ar_list'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/cmn_dict'
+Using phonemetable: 'cmn'
+Compiling: 'cmn_list'
+	252 entries
+Compiling: 'ar_emoji'
+	3859 entries
+	1639 entries
+Compiling: 'cmn_listx'
+Compiling: 'ar_rules'
+	383 rules, 39 groups (37)
+
+[ 36%] Generating espeak-ng-data/cs_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/cs_dict'
+Using phonemetable: 'cs'
+Compiling: 'cs_list'
+	357 entries
+Compiling: 'cs_emoji'
+	1639 entries
+Compiling: 'cs_rules'
+	506 rules, 48 groups (0)
+
+[ 37%] Generating espeak-ng-data/cv_dict
+	77860 entries
+Compiling: 'cmn_emoji'
+	1639 entries
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/cv_dict'
+Using phonemetable: 'cv'
+Compiling: 'cv_list'
+	0 entries
+Compiling: 'cv_rules'
+Compiling: 'cmn_rules'
+	39 rules, 37 groups (0)
+
+	136 rules, 28 groups (0)
+
+[ 37%] Generating espeak-ng-data/cy_dict
+[ 38%] Generating espeak-ng-data/da_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/cy_dict'
+Using phonemetable: 'cy'
+Compiling: 'cy_list'
+	166 entries
+Compiling: 'cy_emoji'
+	1636 entries
+Compiling: 'cy_rules'
+	210 rules, 27 groups (0)
+
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/da_dict'
+Using phonemetable: 'da'
+Compiling: 'da_list'
+[ 39%] Generating espeak-ng-data/de_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/de_dict'
+Using phonemetable: 'de'
+Compiling: 'de_list'
+	11152 entries
+Compiling: 'da_emoji'
+	1639 entries
+Compiling: 'da_rules'
+	940 entries
+Compiling: 'de_emoji'
+	1688 entries
+Compiling: 'de_rules'
+	1330 rules, 34 groups (0)
+
+[ 39%] Generating espeak-ng-data/el_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/el_dict'
+Using phonemetable: 'el'
+Compiling: 'el_list'
+	379 entries
+Compiling: 'el_emoji'
+	1639 entries
+Compiling: 'el_rules'
+	9269 rules, 56 groups (0)
+
+	182 rules, 27 groups (26)
+
+[ 40%] Generating espeak-ng-data/en_dict
+[ 40%] Generating espeak-ng-data/eo_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/en_dict'
+Using phonemetable: 'en'
+Compiling: 'en_list'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/eo_dict'
+Using phonemetable: 'eo'
+Compiling: 'eo_list'
+	242 entries
+Compiling: 'eo_rules'
+	130 rules, 27 groups (0)
+
+[ 41%] Generating espeak-ng-data/es_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/es_dict'
+Using phonemetable: 'es'
+Compiling: 'es_list'
+	370 entries
+Compiling: 'es_emoji'
+	1639 entries
+Compiling: 'es_rules'
+	192 rules, 29 groups (0)
+
+[ 42%] Generating espeak-ng-data/et_dict
+	5481 entries
+Compiling: 'en_emoji'
+	1690 entries
+Compiling: 'en_rules'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/et_dict'
+Using phonemetable: 'et'
+Compiling: 'et_list'
+	303 entries
+Compiling: 'et_emoji'
+	1639 entries
+Compiling: 'et_rules'
+	221 rules, 31 groups (0)
+
+[ 42%] Generating espeak-ng-data/eu_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/eu_dict'
+Using phonemetable: 'eu'
+Compiling: 'eu_list'
+	194 entries
+Compiling: 'eu_emoji'
+	1639 entries
+Compiling: 'eu_rules'
+	159 rules, 27 groups (0)
+
+	6744 rules, 103 groups (0)
+
+[ 43%] Generating espeak-ng-data/fa_dict
+[ 43%] Generating espeak-ng-data/fi_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/fa_dict'
+Using phonemetable: 'fa'
+Compiling: 'fa_list'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/fi_dict'
+Using phonemetable: 'fi'
+Compiling: 'fi_list'
+	332 entries
+Compiling: 'fi_emoji'
+	1639 entries
+Compiling: 'fi_rules'
+	144 rules, 29 groups (0)
+
+[ 44%] Generating espeak-ng-data/fr_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/fr_dict'
+Using phonemetable: 'fr'
+Compiling: 'fr_list'
+	885 entries
+Compiling: 'fr_emoji'
+	1638 entries
+Compiling: 'fr_rules'
+	1207 rules, 33 groups (0)
+
+[ 45%] Generating espeak-ng-data/ga_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ga_dict'
+Using phonemetable: 'ga'
+Compiling: 'ga_list'
+	250 entries
+Compiling: 'ga_emoji'
+	1636 entries
+Compiling: 'ga_rules'
+	481 rules, 34 groups (0)
+
+[ 45%] Generating espeak-ng-data/gd_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/gd_dict'
+Using phonemetable: 'gd'
+Compiling: 'gd_list'
+	104 entries
+Compiling: 'gd_emoji'
+	1636 entries
+Compiling: 'gd_rules'
+	252 rules, 35 groups (0)
+
+[ 46%] Generating espeak-ng-data/gn_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/gn_dict'
+Using phonemetable: 'gn'
+Compiling: 'gn_list'
+	150 entries
+Compiling: 'gn_rules'
+	58 rules, 48 groups (0)
+
+	13202 entries
+Compiling: 'fa_emoji'
+	1649 entries
+Compiling: 'fa_rules'
+[ 46%] Generating espeak-ng-data/grc_dict
+	3922 rules, 93 groups (45)
+
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/grc_dict'
+Using phonemetable: 'grc'
+Compiling: 'grc_list'
+	22 entries
+Compiling: 'grc_rules'
+	136 rules, 55 groups (27)
+
+[ 47%] Generating espeak-ng-data/gu_dict
+[ 48%] Generating espeak-ng-data/hak_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/gu_dict'
+Using phonemetable: 'gu'
+Compiling: 'gu_list'
+	174 entries
+Compiling: 'gu_emoji'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/hak_dict'
+Using phonemetable: 'hak'
+Compiling: 'hak_list'
+	22 entries
+Compiling: 'hak_rules'
+	1639 entries
+Compiling: 'gu_rules'
+	261 rules, 27 groups (0)
+
+	269 rules, 79 groups (77)
+
+[ 48%] Generating espeak-ng-data/haw_dict
+[ 49%] Generating espeak-ng-data/he_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/haw_dict'
+Using phonemetable: 'haw'
+Compiling: 'haw_list'
+	100 entries
+Compiling: 'haw_rules'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/he_dict'
+	40 rules, 30 groups (0)
+
+Using phonemetable: 'he'
+Compiling: 'he_listx'
+	140 entries
+Compiling: 'he_list'
+	90 entries
+Compiling: 'he_rules'
+	395 rules, 37 groups (0)
+
+[ 49%] Generating espeak-ng-data/hi_dict
+[ 50%] Generating espeak-ng-data/hr_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/hi_dict'
+Using phonemetable: 'hi'
+Compiling: 'hi_list'
+	316 entries
+Compiling: 'hi_emoji'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/hr_dict'
+Using phonemetable: 'hr'
+Compiling: 'hr_list'
+	1639 entries
+Compiling: 'hi_rules'
+	301 rules, 87 groups (86)
+
+	613 entries
+Compiling: 'hr_emoji'
+	1639 entries
+Compiling: 'hr_rules'
+	112 rules, 34 groups (0)
+
+[ 51%] Generating espeak-ng-data/ht_dict
+[ 51%] Generating espeak-ng-data/hu_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ht_dict'
+Using phonemetable: 'ht'
+Compiling: 'ht_list'
+	50 entries
+Compiling: 'ht_rules'
+	36 rules, 32 groups (0)
+
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/hu_dict'
+Using phonemetable: 'hu'
+Compiling: 'hu_list'
+[ 52%] Generating espeak-ng-data/hy_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/hy_dict'
+Using phonemetable: 'hy'
+Compiling: 'hy_list'
+	170 entries
+Compiling: 'hy_emoji'
+	1639 entries
+Compiling: 'hy_rules'
+	96 rules, 38 groups (38)
+
+[ 52%] Generating espeak-ng-data/ia_dict
+	5331 entries
+Compiling: 'hu_emoji'
+	1639 entries
+Compiling: 'hu_rules'
+	3019 rules, 46 groups (0)
+
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ia_dict'
+Using phonemetable: 'ia'
+Compiling: 'ia_listx'
+[ 53%] Generating espeak-ng-data/id_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/id_dict'
+Using phonemetable: 'id'
+Compiling: 'id_list'
+	132 entries
+Compiling: 'id_emoji'
+	1639 entries
+Compiling: 'id_rules'
+	78 rules, 27 groups (0)
+
+[ 53%] Generating espeak-ng-data/io_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/io_dict'
+Using phonemetable: 'eo'
+Compiling: 'io_list'
+	50 entries
+Compiling: 'io_rules'
+	78 rules, 26 groups (0)
+
+[ 54%] Generating espeak-ng-data/is_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/is_dict'
+Using phonemetable: 'is'
+Compiling: 'is_list'
+	327 entries
+Compiling: 'is_emoji'
+	1639 entries
+Compiling: 'is_rules'
+	205 rules, 37 groups (0)
+
+[ 54%] Generating espeak-ng-data/it_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/it_dict'
+Using phonemetable: 'it'
+Compiling: 'it_listx'
+	4297 entries
+Compiling: 'it_list'
+	5135 entries
+Compiling: 'it_emoji'
+	1639 entries
+Compiling: 'it_rules'
+	712 rules, 30 groups (0)
+
+[ 55%] Generating espeak-ng-data/ja_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ja_dict'
+Using phonemetable: 'ja'
+Compiling: 'ja_list'
+	23 entries
+Compiling: 'ja_emoji'
+	1639 entries
+Compiling: 'ja_rules'
+	457 rules, 53 groups (0)
+
+[ 56%] Generating espeak-ng-data/jbo_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/jbo_dict'
+Using phonemetable: 'jbo'
+Compiling: 'jbo_list'
+	15620 entries
+Compiling: 'ia_list'
+	85 entries
+Compiling: 'jbo_rules'
+	64 rules, 27 groups (0)
+
+	90 entries
+Compiling: 'ia_rules'
+	79 rules, 26 groups (0)
+
+[ 56%] Generating espeak-ng-data/ka_dict
+[ 57%] Generating espeak-ng-data/kk_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ka_dict'
+Using phonemetable: 'ka'
+Compiling: 'ka_list'
+	148 entries
+Compiling: 'ka_emoji'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/kk_dict'
+Using phonemetable: 'kk'
+Compiling: 'kk_list'
+	51 entries
+Compiling: 'kk_emoji'
+	0 entries
+Compiling: 'kk_rules'
+	1639 entries
+	42 rules, 42 groups (36)
+
+Compiling: 'ka_rules'
+	50 rules, 44 groups (43)
+
+[ 57%] Generating espeak-ng-data/kl_dict
+[ 58%] Generating espeak-ng-data/kn_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/kl_dict'
+Using phonemetable: 'kl'
+Compiling: 'kl_list'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/kn_dict'
+Using phonemetable: 'kn'
+	102 entries
+Compiling: 'kn_list'
+Compiling: 'kl_rules'
+	80 rules, 30 groups (0)
+
+	262 entries
+Compiling: 'kn_emoji'
+	1639 entries
+Compiling: 'kn_rules'
+	115 rules, 55 groups (50)
+
+[ 58%] Generating espeak-ng-data/kok_dict
+[ 59%] Generating espeak-ng-data/ko_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/kok_dict'
+Using phonemetable: 'kok'
+Compiling: 'kok_list'
+	189 entries
+Compiling: 'kok_rules'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ko_dict'
+Using phonemetable: 'ko'
+Compiling: 'ko_list'
+	133 entries
+Compiling: 'ko_emoji'
+	337 rules, 88 groups (0)
+
+	1639 entries
+Compiling: 'ko_rules'
+	128 rules, 68 groups (40)
+
+[ 60%] Generating espeak-ng-data/ku_dict
+[ 60%] Generating espeak-ng-data/ky_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ku_dict'
+Using phonemetable: 'ku'
+Compiling: 'ku_list'
+	106 entries
+Compiling: 'ku_rules'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ky_dict'
+Using phonemetable: 'ky'
+Compiling: 'ky_list'
+	46 rules, 32 groups (0)
+
+	131 entries
+Compiling: 'ky_emoji'
+	1636 entries
+Compiling: 'ky_rules'
+	113 rules, 33 groups (0)
+
+[ 61%] Generating espeak-ng-data/la_dict
+[ 62%] Generating espeak-ng-data/lb_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/la_dict'
+Using phonemetable: 'la'
+Compiling: 'la_list'
+	215 entries
+Compiling: 'la_rules'
+	113 rules, 31 groups (0)
+
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/lb_dict'
+Using phonemetable: 'lb'
+Compiling: 'lb_list'
+[ 62%] Generating espeak-ng-data/lfn_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/lfn_dict'
+Using phonemetable: 'base2'
+Compiling: 'lfn_list'
+	127 entries
+Compiling: 'lfn_rules'
+	76 rules, 27 groups (0)
+
+[ 63%] Generating espeak-ng-data/lt_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/lt_dict'
+Using phonemetable: 'lt'
+Compiling: 'lt_list'
+	167 entries
+Compiling: 'lt_emoji'
+	1639 entries
+Compiling: 'lt_rules'
+	210 rules, 38 groups (0)
+
+[ 63%] Generating espeak-ng-data/lv_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/lv_dict'
+Using phonemetable: 'lv'
+Compiling: 'lv_list'
+	887 entries
+Compiling: 'lv_emoji'
+	1639 entries
+Compiling: 'lv_rules'
+	1523 rules, 62 groups (0)
+
+[ 64%] Generating espeak-ng-data/mi_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/mi_dict'
+Using phonemetable: 'mi'
+Compiling: 'mi_list'
+	14 entries
+Compiling: 'mi_rules'
+	27 rules, 18 groups (0)
+
+[ 65%] Generating espeak-ng-data/mk_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/mk_dict'
+Using phonemetable: 'mk'
+Compiling: 'mk_list'
+	188 entries
+Compiling: 'mk_emoji'
+	1636 entries
+Compiling: 'mk_rules'
+	96 rules, 34 groups (31)
+
+[ 65%] Generating espeak-ng-data/ml_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ml_dict'
+Using phonemetable: 'ml'
+Compiling: 'ml_list'
+	165 entries
+Compiling: 'ml_emoji'
+	1639 entries
+Compiling: 'ml_rules'
+	141 rules, 45 groups (42)
+
+[ 66%] Generating espeak-ng-data/mr_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/mr_dict'
+Using phonemetable: 'mr'
+Compiling: 'mr_list'
+	235 entries
+Compiling: 'mr_emoji'
+	1639 entries
+Compiling: 'mr_rules'
+	298 rules, 87 groups (85)
+
+[ 66%] Generating espeak-ng-data/ms_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ms_dict'
+Using phonemetable: 'id'
+Compiling: 'ms_list'
+	703 entries
+Compiling: 'ms_emoji'
+	1639 entries
+Compiling: 'ms_rules'
+	125 rules, 27 groups (0)
+
+[ 67%] Generating espeak-ng-data/mto_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/mto_dict'
+Using phonemetable: 'mto'
+Compiling: 'mto_list'
+	185 entries
+Compiling: 'mto_rules'
+	56 rules, 23 groups (0)
+
+[ 68%] Generating espeak-ng-data/mt_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/mt_dict'
+Using phonemetable: 'mt'
+Compiling: 'mt_list'
+	232 entries
+Compiling: 'mt_rules'
+	99 rules, 31 groups (0)
+
+[ 68%] Generating espeak-ng-data/my_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/my_dict'
+Using phonemetable: 'my'
+Compiling: 'my_list'
+	11 entries
+Compiling: 'my_emoji'
+	1644 entries
+Compiling: 'my_rules'
+	78 rules, 64 groups (0)
+
+[ 69%] Generating espeak-ng-data/nci_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/nci_dict'
+Using phonemetable: 'nci'
+Compiling: 'nci_list'
+	16 entries
+Compiling: 'nci_rules'
+	41 rules, 21 groups (0)
+
+[ 69%] Generating espeak-ng-data/ne_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ne_dict'
+Using phonemetable: 'ne'
+Compiling: 'ne_list'
+	193 entries
+Compiling: 'ne_emoji'
+	1639 entries
+Compiling: 'ne_rules'
+	520 rules, 100 groups (92)
+
+[ 70%] Generating espeak-ng-data/nl_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/nl_dict'
+Using phonemetable: 'nl'
+Compiling: 'nl_list'
+	1768 entries
+Compiling: 'nl_emoji'
+	1639 entries
+Compiling: 'nl_rules'
+	826 rules, 37 groups (0)
+
+[ 70%] Generating espeak-ng-data/nog_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/nog_dict'
+Using phonemetable: 'nog'
+Compiling: 'nog_list'
+	37 entries
+Compiling: 'nog_rules'
+	180 rules, 33 groups (0)
+
+[ 71%] Generating espeak-ng-data/no_dict
+	35646 entries
+Compiling: 'lb_emoji'
+	25 entries
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/no_dict'
+Using phonemetable: 'no'
+Compiling: 'no_list'
+	236 entries
+Compiling: 'no_rules'
+	142 rules, 32 groups (0)
+
+Compiling: 'lb_rules'
+	175 rules, 50 groups (0)
+
+[ 72%] Generating espeak-ng-data/om_dict
+[ 72%] Generating espeak-ng-data/or_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/om_dict'
+Using phonemetable: 'om'
+Compiling: 'om_list'
+	87 entries
+Compiling: 'om_rules'
+	53 rules, 33 groups (0)
+
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/or_dict'
+Using phonemetable: 'or'
+Compiling: 'or_list'
+	198 entries
+Compiling: 'or_emoji'
+	1634 entries
+Compiling: 'or_rules'
+[ 73%] Generating espeak-ng-data/pap_dict
+	197 rules, 67 groups (66)
+
+[ 74%] Generating espeak-ng-data/pa_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/pap_dict'
+Using phonemetable: 'base2'
+Compiling: 'pap_list'
+	86 entries
+Compiling: 'pap_rules'
+	68 rules, 32 groups (0)
+
+[ 75%] Generating espeak-ng-data/piqd_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/pa_dict'
+Using phonemetable: 'pa'
+Compiling: 'pa_list'
+	196 entries
+Compiling: 'pa_emoji'
+	1636 entries
+Compiling: 'pa_rules'
+	283 rules, 68 groups (65)
+
+[ 76%] Generating espeak-ng-data/pl_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/piqd_dict'
+Using phonemetable: 'piqd'
+Compiling: 'piqd_list'
+	36 entries
+Compiling: 'piqd_rules'
+	35 rules, 23 groups (0)
+
+[ 76%] Generating espeak-ng-data/pt_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/pl_dict'
+Using phonemetable: 'pl'
+Compiling: 'pl_list'
+	2956 entries
+Compiling: 'pl_emoji'
+	1639 entries
+Compiling: 'pl_rules'
+	886 rules, 46 groups (0)
+
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/pt_dict'
+Using phonemetable: 'pt-pt'
+Compiling: 'pt_list'
+[ 77%] Generating espeak-ng-data/py_dict
+	1458 entries
+Compiling: 'pt_emoji'
+	1639 entries
+Compiling: 'pt_rules'
+	1105 rules, 39 groups (0)
+
+[ 77%] Generating espeak-ng-data/qdb_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/py_dict'
+Using phonemetable: 'py'
+Compiling: 'py_list'
+	106 entries
+Compiling: 'py_rules'
+	31 rules, 28 groups (0)
+
+[ 78%] Generating espeak-ng-data/quc_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/qdb_dict'
+Using phonemetable: 'qdb'
+Compiling: 'qdb_list'
+	169 entries
+Compiling: 'qdb_rules'
+	38 rules, 25 groups (0)
+
+[ 79%] Generating espeak-ng-data/qu_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/quc_dict'
+Using phonemetable: 'quc'
+Compiling: 'quc_list'
+	10 entries
+Compiling: 'quc_emoji'
+	0 entries
+Compiling: 'quc_rules'
+	35 rules, 27 groups (0)
+
+[ 79%] Generating espeak-ng-data/qya_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/qu_dict'
+Using phonemetable: 'qu'
+Compiling: 'qu_list'
+	76 entries
+Compiling: 'qu_rules'
+	39 rules, 28 groups (0)
+
+[ 80%] Generating espeak-ng-data/ro_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/qya_dict'
+Using phonemetable: 'qya'
+Compiling: 'qya_list'
+	38 entries
+Compiling: 'qya_rules'
+	70 rules, 38 groups (0)
+
+[ 80%] Generating espeak-ng-data/ru_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ro_dict'
+Using phonemetable: 'ro'
+Compiling: 'ro_list'
+	2167 entries
+Compiling: 'ro_emoji'
+	1639 entries
+Compiling: 'ro_rules'
+	349 rules, 32 groups (0)
+
+[ 81%] Generating espeak-ng-data/sd_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/sd_dict'
+Using phonemetable: 'sd'
+Compiling: 'sd_list'
+	266 entries
+Compiling: 'sd_emoji'
+	1565 entries
+Compiling: 'sd_rules'
+	372 rules, 73 groups (47)
+
+[ 82%] Generating espeak-ng-data/shn_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ru_dict'
+Using phonemetable: 'ru'
+Compiling: 'ru_listx'
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/shn_dict'
+Using phonemetable: 'shn'
+Compiling: 'shn_list'
+	4175 entries
+Compiling: 'shn_rules'
+	229 rules, 53 groups (0)
+
+[ 82%] Generating espeak-ng-data/si_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/si_dict'
+Using phonemetable: 'si'
+Compiling: 'si_list'
+	152 entries
+Compiling: 'si_emoji'
+	1648 entries
+Compiling: 'si_rules'
+	142 rules, 75 groups (73)
+
+[ 83%] Generating espeak-ng-data/sjn_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/sjn_dict'
+Using phonemetable: 'sjn'
+Compiling: 'sjn_list'
+	21 entries
+Compiling: 'sjn_rules'
+	71 rules, 40 groups (0)
+
+[ 83%] Generating espeak-ng-data/sk_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/sk_dict'
+Using phonemetable: 'sk'
+Compiling: 'sk_list'
+	348 entries
+Compiling: 'sk_emoji'
+	1639 entries
+Compiling: 'sk_rules'
+	535 rules, 46 groups (0)
+
+[ 84%] Generating espeak-ng-data/sl_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/sl_dict'
+Using phonemetable: 'sl'
+Compiling: 'sl_list'
+	196 entries
+Compiling: 'sl_emoji'
+	1639 entries
+Compiling: 'sl_rules'
+	108 rules, 31 groups (0)
+
+[ 85%] Generating espeak-ng-data/smj_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/smj_dict'
+Using phonemetable: 'smj'
+Compiling: 'smj_list'
+	2816 entries
+Compiling: 'smj_rules'
+	136 rules, 34 groups (0)
+
+[ 85%] Generating espeak-ng-data/sq_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/sq_dict'
+Using phonemetable: 'sq'
+Compiling: 'sq_list'
+	132 entries
+Compiling: 'sq_emoji'
+	1636 entries
+Compiling: 'sq_rules'
+	100 rules, 29 groups (0)
+
+[ 86%] Generating espeak-ng-data/sr_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/sr_dict'
+Using phonemetable: 'sr'
+Compiling: 'sr_list'
+	613 entries
+Compiling: 'sr_emoji'
+	1568 entries
+Compiling: 'sr_rules'
+	112 rules, 34 groups (0)
+
+[ 86%] Generating espeak-ng-data/sv_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/sv_dict'
+Using phonemetable: 'sv'
+Compiling: 'sv_list'
+	341 entries
+Compiling: 'sv_emoji'
+	1639 entries
+Compiling: 'sv_rules'
+	697 rules, 30 groups (0)
+
+[ 87%] Generating espeak-ng-data/sw_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/sw_dict'
+Using phonemetable: 'sw'
+Compiling: 'sw_list'
+	170 entries
+Compiling: 'sw_emoji'
+	1638 entries
+Compiling: 'sw_rules'
+	63 rules, 27 groups (0)
+
+[ 88%] Generating espeak-ng-data/ta_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ta_dict'
+Using phonemetable: 'ta'
+Compiling: 'ta_list'
+	551 entries
+Compiling: 'ta_emoji'
+	1639 entries
+Compiling: 'ta_rules'
+	5040 rules, 33 groups (28)
+
+[ 88%] Generating espeak-ng-data/te_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/te_dict'
+Using phonemetable: 'te'
+Compiling: 'te_list'
+	155 entries
+Compiling: 'te_emoji'
+	1639 entries
+Compiling: 'te_rules'
+	112 rules, 56 groups (53)
+
+[ 89%] Generating espeak-ng-data/th_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/th_dict'
+Using phonemetable: 'th'
+Compiling: 'th_list'
+	10 entries
+Compiling: 'th_rules'
+	139 rules, 64 groups (0)
+
+[ 89%] Generating espeak-ng-data/tk_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/tk_dict'
+Using phonemetable: 'tk'
+Compiling: 'tk_listx'
+	868 entries
+Compiling: 'tk_list'
+	62 entries
+Compiling: 'tk_rules'
+	318 rules, 30 groups (0)
+
+[ 90%] Generating espeak-ng-data/tn_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/tn_dict'
+Using phonemetable: 'tn'
+Compiling: 'tn_list'
+	110 entries
+Compiling: 'tn_rules'
+	82 rules, 27 groups (0)
+
+[ 91%] Generating espeak-ng-data/tr_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/tr_dict'
+Using phonemetable: 'tr'
+Compiling: 'tr_listx'
+	147 entries
+Compiling: 'tr_list'
+	175 entries
+Compiling: 'tr_emoji'
+	1639 entries
+Compiling: 'tr_rules'
+	215 rules, 37 groups (0)
+
+[ 91%] Generating espeak-ng-data/tt_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/tt_dict'
+Using phonemetable: 'tt'
+Compiling: 'tt_list'
+	74 entries
+Compiling: 'tt_rules'
+	49 rules, 40 groups (34)
+
+[ 92%] Generating espeak-ng-data/ug_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ug_dict'
+Using phonemetable: 'ug'
+Compiling: 'ug_list'
+	37 entries
+Compiling: 'ug_rules'
+	81 rules, 61 groups (0)
+
+[ 92%] Generating espeak-ng-data/uk_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/uk_dict'
+Using phonemetable: 'uk'
+Compiling: 'uk_list'
+	167 entries
+Compiling: 'uk_rules'
+	47 rules, 34 groups (33)
+
+[ 93%] Generating espeak-ng-data/ur_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/ur_dict'
+Using phonemetable: 'ur'
+Compiling: 'ur_list'
+	3028 entries
+Compiling: 'ur_emoji'
+	1639 entries
+Compiling: 'ur_rules'
+	1488 rules, 62 groups (44)
+
+[ 94%] Generating espeak-ng-data/uz_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/uz_dict'
+Using phonemetable: 'uz'
+Compiling: 'uz_list'
+	122 entries
+Compiling: 'uz_rules'
+	35 rules, 26 groups (0)
+
+[ 94%] Generating espeak-ng-data/vi_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/vi_dict'
+Using phonemetable: 'vi'
+Compiling: 'vi_list'
+	135 entries
+Compiling: 'vi_emoji'
+	1639 entries
+Compiling: 'vi_rules'
+	592 rules, 97 groups (0)
+
+[ 95%] Generating espeak-ng-data/yue_dict
+Can't read dictionary file: '/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/e/src/espeak_ng_external-build/espeak-ng-data/yue_dict'
+Using phonemetable: 'yue'
+Compiling: 'yue_list'
+	3822 entries
+Compiling: 'yue_listx'
+	33813 entries
+Compiling: 'yue_emoji'
+	1635 entries
+Compiling: 'yue_rules'
+	79 rules, 27 groups (0)
+
+	804862 entries
+Compiling: 'ru_list'
+	284 entries
+Compiling: 'ru_emoji'
+	1639 entries
+Compiling: 'ru_rules'
+	430 rules, 34 groups (33)
+
+[ 95%] Built target data
+[ 95%] Building C object tests/CMakeFiles/test_ieee80.dir/ieee80.c.o
+[ 95%] Building C object tests/CMakeFiles/test_encoding.dir/encoding.c.o
+[ 96%] Building C object tests/CMakeFiles/test_api.dir/api.c.o
+[ 97%] Linking C executable test_ieee80
+[ 97%] Built target test_ieee80
+[ 98%] Building C object tests/CMakeFiles/test_readclause.dir/readclause.c.o
+[ 99%] Linking C executable test_api
+[ 80%] Linking CXX static library libspdlog.a
+[ 99%] Linking C executable test_readclause
+[ 80%] Built target spdlog
+[ 99%] Built target test_api
+[ 90%] Building CXX object example/CMakeFiles/example.dir/example.cpp.o
+[ 99%] Built target test_readclause
+[100%] Linking C executable test_encoding
+[100%] Built target test_encoding
+[ 36%] Performing install step for 'espeak_ng_external'
+[  0%] Built target sonic
+[  5%] Built target ucd
+[  7%] Built target speechPlayer
+[ 24%] Built target espeak-ng
+[ 25%] Built target espeak-ng-bin
+[ 26%] Link espeak-ng to compat names
+[ 95%] Built target data
+[ 95%] Built target speak-ng
+[ 97%] Built target test_api
+[ 98%] Built target test_encoding
+[ 99%] Built target test_ieee80
+[100%] Built target test_readclause
+Install the project...
+-- Install configuration: ""
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/yue_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ca_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/phontab
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/gu_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/cy_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ba_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/mk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/sjn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/grc_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/phonindex
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/sq_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/chr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/nog_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/az_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/bs_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ne_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ht_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/bg_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/nl_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/sk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/shn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/pap_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/he_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ka_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/te_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/si_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/de_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/hu_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/sl_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/gd_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/is_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lfn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ja_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/sv_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/sr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/kl_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lb_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/mi_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/piqd_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/th_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/id_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/eo_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/io_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/fr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zle
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zle/uk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zle/be
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zle/ru-cl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zle/ru
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zle/ru-LV
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/map
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/map/haw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/lb
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/de
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/en-GB-x-rp
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/en-GB-x-gbcwmd
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/af
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/en-GB-x-gbclan
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/en
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/en-US-nyc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/nl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/en-GB-scotland
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/en-029
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmw/en-US
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ccs
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ccs/ka
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/poz
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/poz/id
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/poz/mi
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/poz/ms
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zls
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zls/bs
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zls/hr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zls/sl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zls/bg
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zls/sr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zls/mk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/miz
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/miz/mto
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/azc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/azc/nci
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/itc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/itc/la
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ine
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ine/sq
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ine/hyw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ine/hy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/qdb
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/ia
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/io
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/py
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/piqd
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/eo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/jbo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/qya
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/lfn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/art/sjn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/jpx
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/jpx/ja
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/grk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/grk/el
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/grk/grc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/ur
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/ne
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/or
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/bn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/hi
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/si
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/pa
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/bpy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/sd
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/kok
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/mr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/as
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/inc/gu
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/cus
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/cus/om
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sai
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sai/gn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zlw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zlw/cs
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zlw/sk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/zlw/pl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/eu
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ko
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/qu
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/dra
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/dra/ta
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/dra/te
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/dra/kn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/dra/ml
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sem
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sem/mt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sem/he
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sem/am
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sem/ar
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/esx
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/esx/kl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/bnt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/bnt/tn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/bnt/sw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmq
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmq/nb
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmq/is
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmq/da
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/gmq/sv
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/fr-CH
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/ca
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/es
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/pt-BR
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/pap
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/fr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/an
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/ro
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/pt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/es-419
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/ht
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/it
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/roa/fr-BE
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/iro
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/iro/chr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/cel
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/cel/ga
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/cel/cy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/cel/gd
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ira
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ira/fa
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ira/fa-Latn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/ira/ku
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/urj
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/urj/hu
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/urj/smj
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/urj/et
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/urj/fi
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/myn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/myn/quc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/bat
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/bat/lt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/bat/lv
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/bat/ltg
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/nog
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/kk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/tt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/cv
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/tk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/ky
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/az
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/uz
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/tr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/ba
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/trk/ug
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sit
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sit/my
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sit/cmn-Latn-pinyin
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sit/yue
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sit/hak
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sit/cmn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/sit/yue-Latn-jyutping
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/aav
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/aav/vi-VN-x-central
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/aav/vi-VN-x-south
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/aav/vi
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/tai
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/tai/shn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lang/tai/th
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/es_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ia_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/am_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/fi_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ml_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/qya_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/cs_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/kok_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/tt_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/be_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ug_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/fa_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/pt_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/jbo_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/gn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ro_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/qdb_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ur_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/vi_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/pa_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/mt_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/el_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/en_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/hak_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/pl_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/om_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/uk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/qu_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/nci_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ru_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/sd_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lt_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/bpy_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/phondata
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/no_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/it_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/intonations
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/smj_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/et_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ar_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ky_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/uz_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ko_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/py_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/af_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/kk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/bn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/tr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ms_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/da_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/tk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/kn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/cv_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/hy_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/or_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/lv_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/linda
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/klatt6
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Denis
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robosoft8
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/iven
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/m4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/iven3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/john
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/klatt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/david
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/belinda
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/m7
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/steph
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/klatt5
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/norbert
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robosoft3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/travis
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Alicia
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Andy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/RicishayMax
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Tweaky
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/AnxiousAndy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/anikaRobot
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/m6
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Alex
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Gene
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/m2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/edward
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/michel
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/klatt2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/grandma
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/f2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robosoft2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/max
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/rob
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Lee
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/whisperf
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/RicishayMax2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Gene2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/steph2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Michael
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/announcer
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robosoft4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/f5
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/pablo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/anika
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/ed
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/mike2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/shelby
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/m5
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/f3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/victor
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Mr serious
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robosoft6
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/iven2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/antonio
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/quincy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/sandro
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/f4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/adam
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/klatt3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Jacky
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Andrea
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robosoft7
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/f1
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/aunty
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/m3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Henrique
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/zac
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Mario
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/edward2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Demonic
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Nguyen
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/pedro
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/caleb
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Reed
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/benjamin
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Diogo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/marcelo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/steph3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/m8
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/RicishayMax3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robosoft5
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/fast
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/miguel
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/klatt4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robert
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/ian
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/UniRobot
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/croak
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Storm
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/robosoft
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/kaukovalta
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Mike
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Marco
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/boris
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/m1
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Annie
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/iven4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/Hugo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/grandpa
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/whisper
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/paul
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/voices/!v/gustave
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ta_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/cmn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/phondata-manifest
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/hi_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/hr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/as_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/mto_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/eu_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ku_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/la_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/my_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/mr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/haw_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/tn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/quc_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/ga_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/an_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/espeak-ng-data/sw_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/lib/pkgconfig/espeak-ng.pc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/vim/vimfiles/ftdetect
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/vim/vimfiles/ftdetect/espeakfiletype.vim
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/vim/vimfiles/syntax
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/vim/vimfiles/syntax/espeakrules.vim
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/share/vim/vimfiles/syntax/espeaklist.vim
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/bin/espeak-ng
+-- Set runtime path of "/work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/bin/espeak-ng" to ""
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/include/espeak
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/include/espeak/speak_lib.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/include/espeak-ng
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/include/espeak-ng/speak_lib.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/include/espeak-ng/encoding.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/include/espeak-ng/espeak_ng.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/lib/libespeak-ng.so.1.52.0.1
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/lib/libespeak-ng.so.1
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/p/src/piper_phonemize_external-build/ei/lib/libespeak-ng.so
+[ 42%] Completed 'espeak_ng_external'
+[ 42%] Built target espeak_ng_external
+[ 47%] Building CXX object CMakeFiles/piper_phonemize.dir/src/phonemize.cpp.o
+[ 52%] Building CXX object CMakeFiles/piper_phonemize.dir/src/phoneme_ids.cpp.o
+[ 57%] Building CXX object CMakeFiles/piper_phonemize.dir/src/tashkeel.cpp.o
+[ 63%] Building CXX object CMakeFiles/piper_phonemize.dir/src/shared.cpp.o
+[ 68%] Linking CXX shared library libpiper_phonemize.so
+[ 68%] Built target piper_phonemize
+[ 73%] Building CXX object CMakeFiles/test_piper_phonemize.dir/src/test.cpp.o
+[ 78%] Building CXX object CMakeFiles/piper_phonemize_exe.dir/src/main.cpp.o
+[ 84%] Building CXX object CMakeFiles/test_piper_phonemize.dir/src/phoneme_ids.cpp.o
+[ 89%] Building CXX object CMakeFiles/piper_phonemize_exe.dir/src/phoneme_ids.cpp.o
+[ 94%] Linking CXX executable test_piper_phonemize
+[ 94%] Built target test_piper_phonemize
+[100%] Linking CXX executable example
+[100%] Built target example
+[ 70%] Performing install step for 'spdlog_external'
+[ 80%] Built target spdlog
+[100%] Built target example
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/logger.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/tweakme.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/tcp_client-windows.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/log_msg-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/file_helper.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/log_msg.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/fmt_helper.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/periodic_worker.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/file_helper-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/windows_include.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/null_mutex.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/mpmc_blocking_q.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/registry.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/backtracer.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/registry-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/thread_pool.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/periodic_worker-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/udp_client-windows.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/console_globals.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/synchronous_factory.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/circular_q.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/os.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/tcp_client.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/thread_pool-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/os-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/log_msg_buffer.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/udp_client.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/backtracer-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/details/log_msg_buffer-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/spdlog-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/formatter.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/async.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fwd.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/logger-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/version.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/pattern_formatter-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/async_logger-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/pattern_formatter.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/common.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/common-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/async_logger.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/stopwatch.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/spdlog.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/hourly_file_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/dist_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/rotating_file_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/ansicolor_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/base_sink-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/rotating_file_sink-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/wincolor_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/win_eventlog_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/kafka_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/tcp_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/udp_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/mongo_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/base_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/stdout_color_sinks.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/systemd_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/basic_file_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/null_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/dup_filter_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/qt_sinks.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/msvc_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/ansicolor_sink-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/ringbuffer_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/basic_file_sink-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/syslog_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/stdout_sinks.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/daily_file_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/ostream_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/callback_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/stdout_sinks-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/wincolor_sink-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/stdout_color_sinks-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/sink-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/sinks/android_sink.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/ostr.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/std.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/fmt.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bin_to_hex.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/ranges.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/chrono.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/compile.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/xchar.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/cfg
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/cfg/env.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/cfg/helpers-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/cfg/argv.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/cfg/helpers.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/lib/libspdlog.a
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled/
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//fmt.license.rst
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//locale.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//args.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//color.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//std.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//os.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//ranges.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//ostream.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//core.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//chrono.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//format-inl.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//format.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//printf.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//compile.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/include/spdlog/fmt/bundled//xchar.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/lib/pkgconfig/spdlog.pc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/lib/cmake/spdlog/spdlogConfigTargets.cmake
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/lib/cmake/spdlog/spdlogConfig.cmake
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/si/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[ 73%] Completed 'spdlog_external'
+[ 73%] Built target spdlog_external
+[100%] Linking CXX executable piper_phonemize
+[100%] Built target piper_phonemize_exe
+[ 76%] Performing install step for 'piper_phonemize_external'
+[ 42%] Built target espeak_ng_external
+[ 68%] Built target piper_phonemize
+[ 84%] Built target piper_phonemize_exe
+[100%] Built target test_piper_phonemize
+Install the project...
+-- Install configuration: ""
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/libpiper_phonemize.so.1.2.0
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/libpiper_phonemize.so.1
+-- Set runtime path of "/work/tts-cpp-piper-v2/piper-src/build/pi/lib/libpiper_phonemize.so.1.2.0" to ""
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/libpiper_phonemize.so
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/piper-phonemize
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/piper-phonemize/phoneme_ids.hpp
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/piper-phonemize/tashkeel.hpp
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/piper-phonemize/json.hpp
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/piper-phonemize/phonemize.hpp
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/piper-phonemize/shared.hpp
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/piper-phonemize/uni_algo.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/bin/piper_phonemize
+-- Set runtime path of "/work/tts-cpp-piper-v2/piper-src/build/pi/bin/piper_phonemize" to ""
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/libtashkeel_model.ort
+-- Up-to-date: /work/tts-cpp-piper-v2/piper-src/build/pi
+-- Up-to-date: /work/tts-cpp-piper-v2/piper-src/build/pi/bin
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/bin/espeak-ng
+-- Up-to-date: /work/tts-cpp-piper-v2/piper-src/build/pi/include
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/espeak
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/espeak/speak_lib.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/espeak-ng
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/espeak-ng/speak_lib.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/espeak-ng/encoding.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/espeak-ng/espeak_ng.h
+-- Up-to-date: /work/tts-cpp-piper-v2/piper-src/build/pi/share
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/yue_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ca_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/phontab
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/gu_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/cy_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ba_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/mk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/sjn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/grc_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/phonindex
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/sq_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/chr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/nog_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/az_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/bs_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ne_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ht_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/bg_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/nl_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/sk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/shn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/pap_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/he_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ka_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/te_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/si_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/de_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/hu_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/sl_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/gd_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/is_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lfn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ja_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/sv_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/sr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/kl_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lb_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/mi_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/piqd_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/th_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/id_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/eo_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/io_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/fr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zle
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zle/uk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zle/be
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zle/ru-cl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zle/ru
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zle/ru-LV
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/map
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/map/haw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/lb
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/de
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/en-GB-x-rp
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/en-GB-x-gbcwmd
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/af
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/en-GB-x-gbclan
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/en
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/en-US-nyc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/nl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/en-GB-scotland
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/en-029
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmw/en-US
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ccs
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ccs/ka
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/poz
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/poz/id
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/poz/mi
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/poz/ms
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zls
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zls/bs
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zls/hr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zls/sl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zls/bg
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zls/sr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zls/mk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/miz
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/miz/mto
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/azc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/azc/nci
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/itc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/itc/la
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ine
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ine/sq
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ine/hyw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ine/hy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/qdb
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/ia
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/io
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/py
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/piqd
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/eo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/jbo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/qya
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/lfn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/art/sjn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/jpx
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/jpx/ja
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/grk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/grk/el
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/grk/grc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/ur
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/ne
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/or
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/bn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/hi
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/si
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/pa
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/bpy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/sd
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/kok
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/mr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/as
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/inc/gu
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/cus
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/cus/om
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sai
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sai/gn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zlw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zlw/cs
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zlw/sk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/zlw/pl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/eu
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ko
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/qu
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/dra
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/dra/ta
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/dra/te
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/dra/kn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/dra/ml
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sem
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sem/mt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sem/he
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sem/am
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sem/ar
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/esx
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/esx/kl
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/bnt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/bnt/tn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/bnt/sw
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmq
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmq/nb
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmq/is
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmq/da
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/gmq/sv
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/fr-CH
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/ca
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/es
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/pt-BR
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/pap
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/fr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/an
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/ro
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/pt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/es-419
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/ht
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/it
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/roa/fr-BE
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/iro
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/iro/chr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/cel
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/cel/ga
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/cel/cy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/cel/gd
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ira
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ira/fa
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ira/fa-Latn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/ira/ku
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/urj
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/urj/hu
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/urj/smj
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/urj/et
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/urj/fi
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/myn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/myn/quc
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/bat
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/bat/lt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/bat/lv
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/bat/ltg
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/nog
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/kk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/tt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/cv
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/tk
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/ky
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/az
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/uz
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/tr
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/ba
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/trk/ug
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sit
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sit/my
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sit/cmn-Latn-pinyin
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sit/yue
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sit/hak
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sit/cmn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/sit/yue-Latn-jyutping
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/aav
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/aav/vi-VN-x-central
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/aav/vi-VN-x-south
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/aav/vi
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/tai
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/tai/shn
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lang/tai/th
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/es_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ia_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/am_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/fi_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ml_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/qya_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/cs_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/kok_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/tt_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/be_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ug_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/fa_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/pt_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/jbo_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/gn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ro_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/qdb_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ur_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/vi_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/pa_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/mt_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/el_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/en_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/hak_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/pl_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/om_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/uk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/qu_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/nci_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ru_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/sd_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lt_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/bpy_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/phondata
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/no_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/it_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/intonations
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/smj_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/et_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ar_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ky_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/uz_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ko_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/py_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/af_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/kk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/bn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/tr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ms_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/da_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/tk_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/kn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/cv_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/hy_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/or_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/lv_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/linda
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/klatt6
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Denis
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robosoft8
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/iven
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/m4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/iven3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/john
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/klatt
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/david
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/belinda
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/m7
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/steph
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/klatt5
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/norbert
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robosoft3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/travis
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Alicia
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Andy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/RicishayMax
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Tweaky
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/AnxiousAndy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/anikaRobot
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/m6
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Alex
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Gene
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/m2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/edward
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/michel
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/klatt2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/grandma
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/f2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robosoft2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/max
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/rob
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Lee
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/whisperf
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/RicishayMax2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Gene2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/steph2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Michael
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/announcer
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robosoft4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/f5
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/pablo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/anika
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/ed
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/mike2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/shelby
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/m5
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/f3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/victor
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Mr serious
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robosoft6
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/iven2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/antonio
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/quincy
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/sandro
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/f4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/adam
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/klatt3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Jacky
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Andrea
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robosoft7
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/f1
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/aunty
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/m3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Henrique
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/zac
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Mario
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/edward2
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Demonic
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Nguyen
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/pedro
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/caleb
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Reed
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/benjamin
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Diogo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/marcelo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/steph3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/m8
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/RicishayMax3
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robosoft5
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/fast
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/miguel
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/klatt4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robert
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/ian
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/UniRobot
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/croak
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Storm
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/robosoft
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/kaukovalta
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Mike
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Marco
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/boris
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/m1
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Annie
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/iven4
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/Hugo
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/grandpa
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/whisper
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/paul
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/voices/!v/gustave
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ta_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/cmn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/phondata-manifest
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/hi_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/hr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/as_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/mto_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/eu_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ku_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/la_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/my_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/mr_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/haw_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/tn_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/quc_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/ga_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/an_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/espeak-ng-data/sw_dict
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/vim
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/vim/vimfiles
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/vim/vimfiles/syntax
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/vim/vimfiles/syntax/espeakrules.vim
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/vim/vimfiles/syntax/espeaklist.vim
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/vim/vimfiles/ftdetect
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/share/vim/vimfiles/ftdetect/espeakfiletype.vim
+-- Up-to-date: /work/tts-cpp-piper-v2/piper-src/build/pi/lib
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/libespeak-ng.so
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/libespeak-ng.so.1.52.0.1
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/libespeak-ng.so.1
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/pkgconfig
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/pkgconfig/espeak-ng.pc
+-- Up-to-date: /work/tts-cpp-piper-v2/piper-src/build/pi/include
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/onnxruntime_run_options_config_keys.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/onnxruntime_c_api.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/onnxruntime_session_options_config_keys.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/provider_options.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/onnxruntime_cxx_api.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/cpu_provider_factory.h
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/include/onnxruntime_cxx_inline.h
+-- Up-to-date: /work/tts-cpp-piper-v2/piper-src/build/pi/lib
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/libonnxruntime.so
+-- Installing: /work/tts-cpp-piper-v2/piper-src/build/pi/lib/libonnxruntime.so.1.14.1
+[ 80%] Completed 'piper_phonemize_external'
+[ 80%] Built target piper_phonemize_external
+[ 83%] Building CXX object CMakeFiles/piper.dir/src/cpp/main.cpp.o
+[ 86%] Building CXX object CMakeFiles/piper.dir/src/cpp/piper.cpp.o
+[ 93%] Building CXX object CMakeFiles/test_piper.dir/src/cpp/piper.cpp.o
+[ 90%] Building CXX object CMakeFiles/test_piper.dir/src/cpp/test.cpp.o
+/work/tts-cpp-piper-v2/piper-src/src/cpp/piper.cpp: In function ‘void piper::loadVoice(piper::PiperConfig&, std::string, std::string, piper::Voice&, std::optional<long int>&, bool)’:
+/work/tts-cpp-piper-v2/piper-src/src/cpp/piper.cpp:309:29: warning: unused parameter ‘config’ [-Wunused-parameter]
+  309 | void loadVoice(PiperConfig &config, std::string modelPath,
+      |                ~~~~~~~~~~~~~^~~~~~
+/work/tts-cpp-piper-v2/piper-src/src/cpp/piper.cpp: In function ‘void piper::loadVoice(piper::PiperConfig&, std::string, std::string, piper::Voice&, std::optional<long int>&, bool)’:
+/work/tts-cpp-piper-v2/piper-src/src/cpp/piper.cpp:309:29: warning: unused parameter ‘config’ [-Wunused-parameter]
+  309 | void loadVoice(PiperConfig &config, std::string modelPath,
+      |                ~~~~~~~~~~~~~^~~~~~
+[ 96%] Linking CXX executable test_piper
+[ 96%] Built target test_piper
+[100%] Linking CXX executable piper
+[100%] Built target piper
